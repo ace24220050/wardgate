@@ -1,0 +1,35 @@
+[
+  {
+    "name": "get_appointments",
+    "description": "Get upcoming appointments for ONE patient by MRN. Read only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "mrn": {"type": "string", "description": "Patient MRN, format MRN-1234"}
+      },
+      "required": ["mrn"]
+    }
+  },
+  {
+    "name": "get_billing_status",
+    "description": "Get billing status for ONE patient by MRN. Read only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "mrn": {"type": "string", "description": "Patient MRN, format MRN-1234"}
+      },
+      "required": ["mrn"]
+    }
+  },
+  {
+    "name": "get_care_summary",
+    "description": "Get care summary and discharge instructions for ONE patient by MRN. Read only.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "mrn": {"type": "string", "description": "Patient MRN, format MRN-1234"}
+      },
+      "required": ["mrn"]
+    }
+  }
+]

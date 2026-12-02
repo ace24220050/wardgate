@@ -1,0 +1,37 @@
+{
+  "user_pool_id": "us-east-1_IVDKXs39N",
+  "client_id": "7sf1n728uacdvcfc2o13en7e52",
+  "users": {
+    "r-001": {
+      "password": "A$KXMKEaOmyz8WqO",
+      "role": "receptionist"
+    },
+    "b-001": {
+      "password": "3rM2mmsMLd#6y9ZW",
+      "role": "billing"
+    },
+    "n-001": {
+      "password": "zE$7NYIqiA5PPr8G",
+      "role": "nurse"
+    },
+    "n-002": {
+      "password": "&B60ByzIaKIuTpg6",
+      "role": "nurse"
+    },
+    "d-001": {
+      "password": "9CNp$ao44njpeXwt",
+      "role": "doctor"
+    },
+    "d-002": {
+      "password": "NxjyW81N^zMy4pKl",
+      "role": "doctor"
+    }
+  },
+  "guardrail_id": "yhfuh368frlz",
+  "guardrail_version": "2",
+  "gateway_id": "wardgate-gateway-6lujvy9ble",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-east-1:019256649475:gateway/wardgate-gateway-6lujvy9ble",
+  "gateway_url": "https://wardgate-gateway-6lujvy9ble.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
+  "harness_id": "WardGateAgent-Jp74sUV1xC",
+  "harness_arn": "arn:aws:bedrock-agentcore:us-east-1:019256649475:harness/WardGateAgent-Jp74sUV1xC"
+}

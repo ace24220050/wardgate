@@ -1,0 +1,32 @@
+[
+  {
+    "staff_id": "r-001",
+    "name": "Rita Obi",
+    "role": "receptionist"
+  },
+  {
+    "staff_id": "b-001",
+    "name": "Bola Adamu",
+    "role": "billing"
+  },
+  {
+    "staff_id": "n-001",
+    "name": "Ada Nnamdi",
+    "role": "nurse"
+  },
+  {
+    "staff_id": "n-002",
+    "name": "Kemi Bakare",
+    "role": "nurse"
+  },
+  {
+    "staff_id": "d-001",
+    "name": "Dr. Tola Adeyemi",
+    "role": "doctor"
+  },
+  {
+    "staff_id": "d-002",
+    "name": "Dr. Sani Yakubu",
+    "role": "doctor"
+  }
+]

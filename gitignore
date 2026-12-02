@@ -1,0 +1,9 @@
+.env
+*.pem
+*.key
+__pycache__/
+.venv/
+.DS_Store
+# Keep raw AWS outputs that contain account IDs out of git
+*.account.json
+.wardgate-state.json
